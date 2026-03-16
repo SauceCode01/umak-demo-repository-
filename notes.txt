@@ -1,6 +1,14 @@
 
 hello world
 
+fruits: 
 1. banana 
 2. apple
 3. orange
+
+vegetables 
+1. kangkong 
+2. talong 
+3. pechay 
+4. ampalaya 
+5. upo 
